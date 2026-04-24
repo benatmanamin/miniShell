@@ -1,0 +1,5 @@
+#
+# test05.txt - Commande inexistante
+#
+
+hdhdht

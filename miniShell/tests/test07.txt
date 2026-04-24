@@ -1,0 +1,9 @@
+#
+# test07.txt - test de tubes 
+#
+
+ls src | grep read | sort -r > toto
+
+cat < toto
+
+rm toto

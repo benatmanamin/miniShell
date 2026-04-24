@@ -1,0 +1,9 @@
+#
+# test08.txt - test de gestion de jobs et d'arrierre plan  
+#
+
+sleep 4 &
+jobs
+stop %1
+jobs
+bg %1

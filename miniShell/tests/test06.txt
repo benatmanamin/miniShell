@@ -1,0 +1,8 @@
+#
+# test06.txt - pas de permission d'écriture
+#
+
+touch titi
+chmod -w titi
+ls > titi
+rm titi

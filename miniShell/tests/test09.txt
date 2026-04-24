@@ -1,0 +1,10 @@
+#
+# test09.txt - test de wordexp
+#
+
+ls *
+echo
+ls ~ 
+echo
+echo $PATH
+echo
